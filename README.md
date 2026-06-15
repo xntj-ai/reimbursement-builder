@@ -1,4 +1,4 @@
-# reimbursement-builder · 中国企业费用报销单生成器
+# baoxiao · 中国企业费用报销单生成器
 
 一个 [Claude Code / Claude](https://claude.com/claude-code) **Skill**:把一个装着发票(PDF + 照片)的文件夹,整理成一份**打印即合规、便于做账和税务备查**的报销单 PDF 包。
 
@@ -27,7 +27,7 @@
 把整个目录放进你的 Claude skills 目录:
 
 ```
-~/.claude/skills/reimbursement-builder/
+~/.claude/skills/baoxiao/
 ```
 
 Claude 会按 `SKILL.md` 的 `description` 自动在"做报销单/费用报销"类请求时调用。
