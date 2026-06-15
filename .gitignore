@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行产出 / 工作目录(含真实发票数据,勿入库)
+parsed.json
+invoices.json
+config.json
+_inv_img/
+*.work/
+out/
+
+# 系统
+.DS_Store
+Thumbs.db
